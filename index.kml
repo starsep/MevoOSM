@@ -1,47 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-<Placemark>
-  <name>GDY183</name>
-  <description>name=GDY183
-amenity=bicycle_rental
-brand=MEVO
-network=MEVO
-operator=CityBike Global
-opening_hours=24/7
-brand:wikidata=Q60860236
-network:wikidata=Q60860236</description>
-  <Point>
-    <coordinates>18.45385,54.53405</coordinates>
-  </Point>
-</Placemark>
-<Placemark>
-  <name>GDY172</name>
-  <description>name=GDY172
-amenity=bicycle_rental
-brand=MEVO
-network=MEVO
-operator=CityBike Global
-opening_hours=24/7
-brand:wikidata=Q60860236
-network:wikidata=Q60860236</description>
-  <Point>
-    <coordinates>18.47827,54.55742</coordinates>
-  </Point>
-</Placemark>
-<Placemark>
-  <name>GDY166</name>
-  <description>name=GDY166
-amenity=bicycle_rental
-brand=MEVO
-network=MEVO
-operator=CityBike Global
-opening_hours=24/7
-brand:wikidata=Q60860236
-network:wikidata=Q60860236</description>
-  <Point>
-    <coordinates>18.43039,54.50112</coordinates>
-  </Point>
-</Placemark>
 </Document>
 </kml>
