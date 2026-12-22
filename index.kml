@@ -1,5 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
+<Placemark>
+  <name>GDY192</name>
+  <description>name=GDY192
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.46271,54.52508</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY191</name>
+  <description>name=GDY191
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.49956,54.53969</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY190</name>
+  <description>name=GDY190
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.49565,54.5585</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY189</name>
+  <description>name=GDY189
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.50725,54.55501</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY193</name>
+  <description>name=GDY193
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.45639,54.45779</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY194</name>
+  <description>name=GDY194
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.476697,54.47446</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY195</name>
+  <description>name=GDY195
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.52284,54.47809</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY196</name>
+  <description>name=GDY196
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.45126,54.45047</coordinates>
+  </Point>
+</Placemark>
+<Placemark>
+  <name>GDY181</name>
+  <description>name=GDY181
+amenity=bicycle_rental
+brand=MEVO
+network=MEVO
+operator=CityBike Global
+opening_hours=24/7
+brand:wikidata=Q60860236
+network:wikidata=Q60860236</description>
+  <Point>
+    <coordinates>18.45123,54.46087</coordinates>
+  </Point>
+</Placemark>
 </Document>
 </kml>
